@@ -58,3 +58,13 @@ Winlator is an Android application that lets you to run Windows (x86_64) applica
 
 Special thanks to all the developers involved in these projects.<br>
 Thank you to all the people who believe in this project.
+----
+
+# WinlatorCN (fork)
+
+This repository is a modified fork of Winlator (base: v11.3, `winlator-app` commit `d8a1a25084afa1530e76cf2739b8aa730624b7f3`) with Simplified Chinese UI, bundled CJK font/locale support, a localized Winlator File Manager (`wfm.exe`), extra settings shortcuts and 2560x1440 resolution support.
+
+- License: GNU Lesser General Public License v2.1 (`LICENSE`) for this fork's modifications; third-party components keep their own licenses.
+- Attributions, third-party licenses and source pointers: `NOTICE.md`, `licenses/`.
+- WFM Chinese changes (MIT upstream) and build script: `third_party/wfm/`.
+- Rebuild instructions and helper scripts: `tools/README.md`.

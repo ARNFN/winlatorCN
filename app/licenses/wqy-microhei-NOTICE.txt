@@ -1,0 +1,14 @@
+Font notice
+===========
+wqy-microhei.ttc is WenQuanYi Micro Hei 文泉驿微米黑.
+Copyright (c) 2007, Google Corp.; Copyright (c) 2008, 2009 WenQuanYi Board of Trustees and Qianqian Fang.
+Licensed under Apache License 2.0 or GNU GPL v3 with font embedding exceptions.
+Source: https://wenq.org/ (project: wqy-microhei 0.2.0-beta)
+The copy in this folder was fetched from the community repo:
+https://github.com/mikezhao0217-droid/winlator-cn (app/src/main/assets/fonts_cjk/wqy-microhei.ttc)
+sha256: 2420e8078af796b19a3f6ef13de527a1a91c1e7171eea115926c614ced1009b3
+
+zh_CN.utf8 locale data: extracted from Ubuntu 24.04 locales-all 2.39-0ubuntu8.14.
+X11 locale data: extracted from Ubuntu libx11-data 1.8.7-1ubuntu0.1.
+Registry patch: written for this package, based on the approach used by the
+Winlator Chinese community (GBK codepage 936, font substitution, font association).

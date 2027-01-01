@@ -1,0 +1,12 @@
+*.log
+local.properties
+.DS_Store
+.idea/
+app/.gradle/
+app/build/
+app/app/build/
+app/app/.cxx/
+app/app/.externalNativeBuild/
+app/local.properties
+app/app/local.properties
+app/build.log
